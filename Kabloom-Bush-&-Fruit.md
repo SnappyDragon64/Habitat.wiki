@@ -6,10 +6,10 @@
 # World Generation & Obtaining
 It has a 1 in 200 chance to generate per chunk in the plains biome.
 
-<img src="https://i.imgur.com/fgBpnQP.png" width="400">
+<img src="https://i.imgur.com/fgBpnQP.png" width="400" align="right">
 
 Right-clicking the bush will cause the fruit to drop and explode, while shearing it will drop the fruit as an item and grants the advancement, **The Bloom Has Been Defused**.
 
-<img src="https://i.imgur.com/OFfKH8j.png" width="400">
+<img src="https://i.imgur.com/OFfKH8j.png" width="400" align="right">
 
 The fruits can also be sold by Wandering Traders.
