@@ -1,6 +1,6 @@
 **Rafflesia** is a plant added in update 0.1 of Bloom and Gloom. It is based on _Rafflesia arnoldii_.
 
-![](https://i.imgur.com/Zc8U8PD.png)
+<img src="https://i.imgur.com/Zc8U8PD.png">
 
 # World Generation & Obtaining
 It generates uncommonly in jungle biomes on grass blocks. A single seed can be obtained by breaking the flower. The seeds can be sold by Wandering Traders.
