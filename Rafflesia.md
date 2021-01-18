@@ -22,3 +22,8 @@ The effect of the cloud created can be changed by "feeding" the flower a suspici
 When a rafflesia makes a poison cloud, there is a 10% chance of adjacent rafflesia flowers becoming pollinated. A pollinated rafflesia spews out dark green particles. It follows the same rule as the cooldown and drops a seed when it reverts back.
 
 ![](https://i.imgur.com/N7LE3SI.png)
+
+# Compatibility
+When **Quark** is installed, the rafflesia seed can be placed in a flower pot.
+
+![](https://i.imgur.com/CyBVNh2.png)
