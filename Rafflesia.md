@@ -15,7 +15,7 @@ Most entities (Player, projectiles, mobs, falling blocks & vehicles) will on col
 
 ![](https://i.imgur.com/PlX5c9D.png)
 
-The effect of the cloud created can be changed by "feeding" the flower a suspicious stew by right-clicking or using dispensers. Only one stew can added at a time and it lasts for one cloud. This gives the **Suspicious...** advancement. A comparator will output a signal of strength 1 when it compares a rafflesia holding a suspicious stew.
+The effect of the cloud created can be changed by "feeding" the flower a suspicious stew by right-clicking or using dispensers. Only one stew can added at a time and it lasts for one cloud. This grants the **Suspicious...** advancement. A comparator will output a signal of strength 1 when it compares a rafflesia holding a suspicious stew.
 
 ![](https://i.imgur.com/OkrrK19.png)
 
