@@ -1,7 +1,7 @@
 **Kabloom Bush** is a plant added in update 0.2 of Bloom and Gloom. It is loosely based on exploding cucumbers.
 
-<img src="https://i.imgur.com/M0eSyVg.png">
-<img src="https://i.imgur.com/tM8sId3.png">
+<img src="https://i.imgur.com/sQm7vVG.png">
+<img src="https://i.imgur.com/2cIyKWn.png">
 
 # World Generation & Obtaining
 It has a 1 in 200 chance to generate per chunk in the plains biome.
