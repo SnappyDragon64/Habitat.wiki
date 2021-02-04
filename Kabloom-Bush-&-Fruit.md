@@ -19,7 +19,7 @@ The bush has a total of 8 growth stages, with the last 4 being repeated for grow
 
 <img src="https://i.imgur.com/xXooUpy.png" width="400">
 
-When fully grown, collision with it excluding bees causes the fruit to drop and explode. If harvested properly, the fruits can be used crafted back into seeds or used as a throwable explosive.
+When fully grown, collision with it excluding bees causes the fruit to drop and explode. If harvested properly, the fruits can be used crafted back into seeds, [sugared kabloom fruit](https://github.com/SnappyDragon18/Bloom-and-Gloom/wiki/Sugared-Kabloom-Fruit) or used as a throwable explosive.
 
 <img src="https://i.imgur.com/EUxYNVB.png" width="400">
 
