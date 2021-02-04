@@ -8,7 +8,7 @@ It generates uncommonly in jungle biomes on grass blocks. A single seed can be o
 <img src="https://i.imgur.com/0bxrSvD.png" width="400">
 
 # Behavior
-Rafflesia has a total of 3 growth stages.
+Rafflesia has a total of 3 growth stages. It can be planted on grass blocks and logs that burn, and has a tag `bloom_and_gloom:rafflesia_plantable_on`.
 
 <img src="https://i.imgur.com/BKyzaGw.png" width="400">
 
