@@ -1,7 +1,6 @@
 **Kabloom Bush** is a plant added in update 0.2 of Bloom and Gloom. It is loosely based on exploding cucumbers.
 
 <img src="https://i.imgur.com/sQm7vVG.png">
-<img src="https://i.imgur.com/2cIyKWn.png">
 
 # World Generation & Obtaining
 It has a 1 in 200 chance to generate per chunk in the plains biome.
@@ -19,15 +18,12 @@ The bush has a total of 8 growth stages, with the last 4 being repeated for grow
 
 <img src="https://i.imgur.com/xXooUpy.png" width="400">
 
-When fully grown, collision with it excluding bees causes the fruit to drop and explode. If harvested properly, the fruits can be used crafted back into seeds, [sugared kabloom fruit](https://github.com/SnappyDragon18/Bloom-and-Gloom/wiki/Sugared-Kabloom-Fruit) or used as a throwable explosive.
+When fully grown, collision with it excluding bees causes the fruit to drop and explode. If harvested properly, the fruits can be used crafted into the pulp.
 
 <img src="https://i.imgur.com/EUxYNVB.png" width="400">
 
 The explosion does not break blocks. It causes knockback and deals some damage in a small area. After being thrown, it has a cooldown of 1 second like ender pearls & chorus fruits.
 
 <img src="https://i.imgur.com/b9a82yj.png" width="400">
-
-# Compatibility
-When **Quark** is installed, kabloom seeds can be placed in a flower pot.
 
 <img src="https://i.imgur.com/KFUXKw4.png" width="400">
