@@ -3,7 +3,7 @@
 <img src="https://i.imgur.com/Mmp6ZZQ.png">
 
 # World Generation & Obtaining
-Slime Ferns generate below Y 40 in slime chunks in the overworld. It drops itself and bone meal can be used on the fern to obtain more. It can also be sold by the Wandering Trader.
+Slime Ferns generate below Y 40 in slime chunks in the overworld. It drops itself and bone meal can be used on the fern in slime chunks to obtain more. It can also be sold by the Wandering Trader.
 
 <img src="https://i.imgur.com/dKEWluc.png" width="400">
 
