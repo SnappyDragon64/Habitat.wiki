@@ -8,9 +8,7 @@ It generates uncommonly in jungle biomes on grass blocks. A single seed can be o
 <img src="https://i.imgur.com/0bxrSvD.png" width="400">
 
 # Behavior
-Rafflesia has a total of 3 growth stages. It can be planted on grass blocks and logs that burn, and uses a block tag `bloom_and_gloom:rafflesia_plantable_on`.
-
-<img src="https://i.imgur.com/BKyzaGw.png" width="400">
+It can be planted on grass blocks and logs that burn, and uses a block tag `bloom_and_gloom:rafflesia_plantable_on`.
 
 Most entities (Player, projectiles, mobs, falling blocks & vehicles) will on collision with the flower will cause it to make a poison cloud that lasts a second. It then goes into a cooldown state for a short period of time (Average time is 68.27s).
 
@@ -23,8 +21,5 @@ The effect of the cloud created can be changed by "feeding" the flower a suspici
 When a rafflesia makes a poison cloud, there is a 10% chance of adjacent rafflesia flowers becoming pollinated. A pollinated rafflesia spews out dark green particles. It follows the same rule as the cooldown and drops a seed when it reverts back.
 
 <img src="https://i.imgur.com/N7LE3SI.png" width="400">
-
-# Compatibility
-When **Quark** is installed, the rafflesia seed can be placed in a flower pot.
 
 <img src="https://i.imgur.com/CyBVNh2.png" width="400">
