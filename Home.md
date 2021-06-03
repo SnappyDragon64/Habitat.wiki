@@ -1,2 +1,2 @@
-![](https://media.discordapp.net/attachments/784067879359479820/800695137826897970/bg_crop.png?width=1440&height=167)
-Welcome to the Bloom-and-Gloom wiki! Bloom and Gloom is a plant mod for minecraft that plans to make the overworld feel more lush by adding more flora.
+![](https://media.discordapp.net/attachments/784067879359479820/845013259610226708/Habitat.png)
+Welcome to the Habitat wiki! Habitat is an overworld expansion mod that aims to add content to preexisting vanilla biomes along with new biomes. Habitat was formerly called Bloom and Gloom, with the focus of the mod originally being plants.
