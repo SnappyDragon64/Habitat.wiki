@@ -1,2 +1,3 @@
-**Bloom and Gloom** currently adds 1 food.
-* [Sugared Kabloom Fruit](https://github.com/SnappyDragon18/Bloom-and-Gloom/wiki/Sugared-Kabloom-Fruit)
+**Bloom and Gloom** currently adds 2 food items.
+* Kabloom Pulp - Dropped from Kabloom Fruit explosions. Can be consumed for 20 seconds of Blast Endurance. Can also be brewed into Potions of Blast Endurance.
+* Dried Ball Cactus - Poor stats, used to brew Potions of Prickling.
