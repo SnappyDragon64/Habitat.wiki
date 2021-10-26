@@ -15,3 +15,11 @@ A Suspicious Stew can be used on it to change the effect of the cloud created an
 It can be planted in a flower pot.
 
 ## IDs and Data
+| Block             | Item              |
+|-------------------|-------------------|
+| habitat:rafflesia | habitat:rafflesia |
+
+| Blockstate  | Values     |
+|-------------|------------|
+| on_cooldown | true/false |
+| has_stew    | true/false |
