@@ -1,14 +1,17 @@
-# Overview
 Rafflesia was added in the update 0.1.
 
-# Generation
+## Generation
 It is found in Jungle biomes, excluding Bamboo Jungles. It generates in patches of 1-2 and has a default chance per chunk of 1 in 3. Generation attempts may be obstructed by bushes and trees.
 
-# Behavior
+## Behavior
+It drops itself as an item when broken.
+
 It can be planted on blocks in the tag `habitat:rafflesia_plantable_on`. By default, it contains Grass Block and Overworld Wood Logs.
 
 When any entity collides with it, it creates an area of effect cloud lasting 1 second that applies the Poison effect for 12 seconds. It goes on a cooldown until it is randomly ticked.
 
-A Suspicious Stew can be used on it to change the effect of the cloud created and grants the advancement ***Suspicious...***. Only one Suspicious Stew can be used at a time. A Comparator outputs a value of 1 with a Rafflesia containing a Suspicious Stew
+A Suspicious Stew can be used on it to change the effect of the cloud created and grants the advancement ***Suspicious...***. Only one Suspicious Stew can be used at a time. A Comparator outputs a value of 1 with a Rafflesia containing a Suspicious Stew.
 
-# IDs and Data
+It can be planted in a flower pot.
+
+## IDs and Data
