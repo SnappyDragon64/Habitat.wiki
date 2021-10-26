@@ -1,14 +1,16 @@
-**Slime Fern** is a plant added in update 0.2.1 of Bloom and Gloom. It is based on ferns.
+Slime Fern was added in the update 0.2.1.
 
 <img src="https://i.imgur.com/Mmp6ZZQ.png">
 
-# World Generation & Obtaining
-Slime Ferns generate below Y 40 in slime chunks in the overworld. It drops itself and bone meal can be used on the fern in slime chunks to obtain more. It can also be sold by the Wandering Trader.
+## Generation
+It is found below y=40 in Slime Chunks in the Overworld. It generates in patches occupying a region of up to 4 x 5 x 4 blocks.
 
-<img src="https://i.imgur.com/dKEWluc.png" width="400">
+## Behavior
+Slime Ferns drip slime particles. This behavior can be viewed [here]().
 
-# Behavior
-Slime Ferns drip slime particles. This behavior can be viewed [here](https://i.imgur.com/noOVUZr.mp4).
+<figure class="video_container">
+  <iframe src="https://i.imgur.com/noOVUZr.mp4" frameborder="0" allowfullscreen="true"> </iframe>
+</figure>
 
 It can also be placed in a flower pot.
 
