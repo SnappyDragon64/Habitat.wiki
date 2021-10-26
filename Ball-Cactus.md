@@ -54,3 +54,8 @@ When an entity with Prickling is hurt by a mob, it has a chance (50% at level 1,
 | habitat:growing_ball_cacti              | habitat:growing_orange_ball_cactus, habitat:growing_pink_ball_cactus, habitat:growing_red_ball_cactus, habitat:growing_yellow_ball_cactus         |
 | habitat:ball_cacti                      | habitat:orange_ball_cactus, habitat:pink_ball_cactus, habitat:red_ball_cactus, habitat:yellow_ball_cactus                                         |
 | habitat:flowering_ball_cacti            | habitat:flowering_orange_ball_cactus, habitat:flowering_pink_ball_cactus, habitat:flowering_red_ball_cactus, habitat:flowering_yellow_ball_cactus |
+
+| Block Tag                   | Content                                                                                                                               |
+|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| habitat:ball_cactus_flowers | habitat:orange_ball_cactus_flower, habitat:pink_ball_cactus_flower, habitat:red_ball_cactus_flower, habitat:yellow_ball_cactus_flower |
+| habitat:ball_cacti          | habitat:orange_ball_cactus, habitat:pink_ball_cactus, habitat:red_ball_cactus, habitat:yellow_ball_cactus                             |
