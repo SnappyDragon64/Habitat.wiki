@@ -25,3 +25,7 @@ It can be planted in a flower pot.
 |-------------|------------|
 | on_cooldown | true/false |
 | has_stew    | true/false |
+
+| Block Tag                      | Contents                                         |
+|--------------------------------|--------------------------------------------------|
+| habitat:rafflesia_plantable_on | #minecraft:logs_that_burn, minecraft:grass_block |
