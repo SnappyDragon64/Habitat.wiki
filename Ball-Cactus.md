@@ -26,3 +26,22 @@ Smelting Ball Cactus in a Furnace or cooking it on a Campfire or a Smoker result
 When an entity with Prickling is hurt by a mob, it has a chance (50% at level 1, 75% at level 2 and 100% at level 3 onwards) to deal thorns damage equal to its level to the attacker.
 
 ## IDs and Data
+| Block                                | Item                              |
+|--------------------------------------|-----------------------------------|
+| habitat:orange_ball_cactus_flower    | habitat:orange_ball_cactus_flower |
+| habitat:pink_ball_cactus_flower      | habitat:pink_ball_cactus_flower   |
+| habitat:red_ball_cactus_flower       | habitat:red_ball_cactus_flower    |
+| habitat:yellow_ball_cactus_flower    | habitat:yellow_ball_cactus_flower |
+| habitat:growing_orange_ball_cactus   | -                                 |
+| habitat:growing_pink_ball_cactus     | -                                 |
+| habitat:growing_red_ball_cactus      | -                                 |
+| habitat:growing_yellow_ball_cactus   | -                                 |
+| habitat:orange_ball_cactus           | habitat:orange_ball_cactus        |
+| habitat:pink_ball_cactus             | habitat:pink_ball_cactus          |
+| habitat:red_ball_cactus              | habitat:red_ball_cactus           |
+| habitat:yellow_ball_cactus           | habitat:yellow_ball_cactus        |
+| habitat:flowering_orange_ball_cactus | -                                 |
+| habitat:flowering_pink_ball_cactus   | -                                 |
+| habitat:flowering_red_ball_cactus    | -                                 |
+| habitat:flowering_yellow_ball_cactus | -                                 |
+| -                                    | habitat:dried_ball_cactus         |
