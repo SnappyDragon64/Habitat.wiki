@@ -6,12 +6,14 @@ Slime Fern was added in the update 0.2.1.
 It is found below y=40 in Slime Chunks in the Overworld. It generates in patches occupying a region of up to 4 x 5 x 4 blocks.
 
 ## Behavior
-Slime Ferns drip slime particles. This behavior can be viewed [here]().
+Slime Ferns act as a visual indicator for Slime Chunks. They drip slime particles. It can be placed on all six sides on a block.
 
-<figure class="video_container">
-  <iframe src="https://i.imgur.com/noOVUZr.mp4" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
+When Bone Meal is used on it, it can create more Slime ferns on valid blocks in an area around it.
 
 It can also be placed in a flower pot.
 
-<img src="https://i.imgur.com/lgm4pdS.png" width="400">
+##IDs and Data
+| Block                   | Item               |
+|-------------------------|--------------------|
+| habitat:slime_fern      | habitat:slime_fern |
+| habitat:wall_slime_fern |          -         |
