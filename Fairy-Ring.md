@@ -8,4 +8,14 @@ Pooka (plural) spawn inside the structure on Grass Blocks in groups of 2 to 3.
 
 # Fairy Ring Mushroom
 
+## Behavior
+
+## Crafting
+
+## IDs and Data
+
 # Pooka
+
+## Behavior
+
+## IDs and Data
