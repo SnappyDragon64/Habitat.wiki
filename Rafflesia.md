@@ -9,6 +9,6 @@ It can be planted on blocks in the tag `habitat:rafflesia_plantable_on`. By defa
 
 When any entity collides with it, it creates an area of effect cloud lasting 1 second that applies the Poison effect for 12 seconds. It goes on a cooldown until it is randomly ticked.
 
-A Suspicious Stew can be used on it to change the effect of the cloud created and grants the advancement ***Suspicious...*** to the player who did it. Only one Suspicious Stew can be used at a time. A Comparator outputs a value of 1 with a Rafflesia containing a Suspicious Stew
+A Suspicious Stew can be used on it to change the effect of the cloud created and grants the advancement ***Suspicious...***. Only one Suspicious Stew can be used at a time. A Comparator outputs a value of 1 with a Rafflesia containing a Suspicious Stew
 
 # IDs and Data
