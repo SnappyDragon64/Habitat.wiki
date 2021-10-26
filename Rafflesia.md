@@ -1,21 +1,5 @@
-**Rafflesia** is a plant added in update 0.1 of Bloom and Gloom. It is based on _Rafflesia arnoldii_.
 
-<img src="https://i.imgur.com/Zc8U8PD.png">
 
-# World Generation & Obtaining
-It generates uncommonly in jungle biomes on grass blocks. A single seed can be obtained by breaking the flower. The seeds can be sold by Wandering Traders.
-
-<img src="https://i.imgur.com/0bxrSvD.png" width="400">
+# Generation
 
 # Behavior
-It can be planted on grass blocks and logs that burn, and uses a block tag `bloom_and_gloom:rafflesia_plantable_on`.
-
-Most entities (Player, projectiles, mobs, falling blocks & vehicles) will on collision with the flower will cause it to make a poison cloud that lasts a second. It then goes into a cooldown state for a short period of time (Average time is 68.27s).
-
-<img src="https://i.imgur.com/PlX5c9D.png" width="400">
-
-The effect of the cloud created can be changed by "feeding" the flower a suspicious stew by right-clicking or using dispensers. Only one stew can added at a time and it lasts for one cloud. This grants the **Suspicious...** advancement. A comparator will output a signal of strength 1 when it compares a rafflesia holding a suspicious stew.
-
-<img src="https://i.imgur.com/OkrrK19.png" width="400">
-
-<img src="https://i.imgur.com/CyBVNh2.png" width="400">
