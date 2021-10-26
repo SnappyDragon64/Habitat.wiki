@@ -16,7 +16,7 @@ It can also be placed in a flower pot.
 | habitat:slime_fern      | habitat:slime_fern |
 | habitat:wall_slime_fern |          -         |
 
-`habitat:slime_fern`:
+#`habitat:slime_fern`
 
 
-`habitat:wall_slime_fern`:
+#`habitat:wall_slime_fern`:
