@@ -1,5 +1,3 @@
-# Fairy Ring
-
 Fairy Rings were added in update 0.3.
 
 ## Generation
