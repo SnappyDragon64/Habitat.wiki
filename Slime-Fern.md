@@ -16,12 +16,12 @@ It can also be placed in a flower pot.
 | habitat:slime_fern      | habitat:slime_fern |
 | habitat:wall_slime_fern |          -         |
 
-#habitat:slime_fern
+###`habitat:slime_fern`
 | Blockstates | Values     |
 |-------------|------------|
 | on_ceiling  | true/false |
 
-#habitat:wall_slime_fern
+###`habitat:wall_slime_fern`
 | Blockstates       | Values                        |
 |-------------------|-------------------------------|
 | horizontal_facing | "north"/"east"/"south"/"west" |
