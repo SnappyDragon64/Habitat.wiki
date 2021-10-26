@@ -1,7 +1,5 @@
 Slime Fern was added in the update 0.2.1.
 
-<img src="https://i.imgur.com/Mmp6ZZQ.png">
-
 ## Generation
 It is found below y=40 in Slime Chunks in the Overworld. It generates in patches occupying a region of up to 4 x 5 x 4 blocks.
 
@@ -17,3 +15,8 @@ It can also be placed in a flower pot.
 |-------------------------|--------------------|
 | habitat:slime_fern      | habitat:slime_fern |
 | habitat:wall_slime_fern |          -         |
+
+`habitat:slime_fern`:
+
+
+`habitat:wall_slime_fern`:
