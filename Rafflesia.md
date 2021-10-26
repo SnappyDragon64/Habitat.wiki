@@ -8,7 +8,7 @@ It drops itself as an item when broken.
 
 It can be planted on blocks in the tag `habitat:rafflesia_plantable_on`. By default, it contains Grass Block and Overworld Wood Logs.
 
-When Bone Meal is used on it, it can create more Rafflesia flowers on valid blocks in an area around.
+When Bone Meal is used on it, it can create more Rafflesia flowers on valid blocks in an area around it.
 
 When any entity collides with it, it creates an area of effect cloud lasting 1 second that applies the Poison effect for 12 seconds. It goes on cooldown until it is randomly ticked.
 
