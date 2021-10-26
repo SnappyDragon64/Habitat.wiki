@@ -11,6 +11,8 @@ Any interaction (Right-clicking, Block breaking, Catching fire, Piston push, Ent
 When thrown, the fruit explodes, dealing damage and knockback in a small area and drops Kabloom Pulp. It has a cooldown of 1 second.
 
 ### Kabloom Pulp
+Kabloom Pulp is used to plant Kabloom Bushes. It can also be planted in a flower pot.
+
 Kabloom Pulp can be consumed to restore 2 hunger and 0.3 saturation. It also grants players the effect Blast Endurance for 20 seconds. Kabloom Pulp can be used to brew potions of Blast Endurance.
 
 ### Blast Endurance
