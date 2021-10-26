@@ -1,0 +1,20 @@
+Ball Cactus was added in the update 0.3.
+
+## Generation
+It is found in Deserts and Badlands. It generates in patches and has a default chance per chunk of 1 in 14. A patch can be of one of the 4 color variants: Orange, Pink, Red and Yellow.
+
+| Variant | Chance |
+|---------|--------|
+| Orange  | 33.33% |
+| Pink    | 33.33% |
+| Red     | 22.22% |
+| Yellow  | 11.11% |
+
+## Behavior
+A fully grown Flowering Ball Cactus drops the Ball Cactus as an item along with the corresponding Ball Cactus Flower item. Both of these can be planted in a flower pot.
+
+Ball Cactus can be placed on blocks in the tag `habitat:ball_cactus_plantable_on`. By default, it contains Sand, Red Sand, Gravel and Coarse Dirt. It will grow into a Flowering Ball Cactus over time. The respective Ball Cactus Flower item can also be used on it to turn it into a Flowering Ball Cactus. Flowering Ball Cactus can be sheared to remove the item.
+
+Ball Cactus Flowers can be planted on blocks in the tag `habitat:ball_cactus_plantable_on`. It will first grow into a Growing Ball Cactus, then Ball Cactus, and finally Flowering Ball Cactus. Ball Cactus Flowers can also be placed on blocks in the tag `habitat:ball_cactus_plantable_on`. By default, it contains Cactus, Dirt, Grass Block, Podzol and Mycelium. When placed on blocks in this tag, Ball Cactus Flowers will **not** grow into the next stage.
+
+All growth stages of Ball Cactus except Growing Ball Cactus deal 1 damage to living entities on contact. Bone meal and bee pollination can advance growth for all growing stages.
