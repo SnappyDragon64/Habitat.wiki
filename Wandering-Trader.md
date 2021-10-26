@@ -1,6 +1,6 @@
 The Wandering Trader can trade the following things to make them obtainable in older worlds:
 
-# Common Trades
+## Common Trades
 | Item                      | Cost | Max Trades |
 | :---                      | ---: |       ---: |
 | Rafflesia                 |    3 |         12 |
