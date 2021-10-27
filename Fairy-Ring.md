@@ -47,6 +47,14 @@ The Suspicious Stews obtained can be of one of these types:
 | Poison       | 10s      |
 
 ## IDs and Data
+| Block                                     | Item                                      |
+|-------------------------------------------|-------------------------------------------|
+| habitat:fairy_ring_mushroom               | habitat:fairy_ring_mushroom               |
+| habitat:fairy_ring_mushroom_block         | habitat:fairy_ring_mushroom_block         |
+| habitat:fairylight                        | habitat:fairylight                        |
+| habitat:fairy_ring_mushroom_stem          | habitat:fairy_ring_mushroom_stem          |
+| habitat:enhanced_fairy_ring_mushroom_stem | habitat:enhanced_fairy_ring_mushroom_stem |
+| habitat:fairy_spore_lantern               | habitat:fairy_spore_lantern               |
 
 # Pooka
 
