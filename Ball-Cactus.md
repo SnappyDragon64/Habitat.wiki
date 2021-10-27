@@ -17,7 +17,10 @@ Ball Cactus can be placed on blocks in the tag `habitat:ball_cactus_plantable_on
 
 Ball Cactus Flowers can be planted on blocks in the tag `habitat:ball_cactus_plantable_on`. It will first grow into a Growing Ball Cactus, then Ball Cactus, and finally Flowering Ball Cactus. Ball Cactus Flowers can also be placed on blocks in the tag `habitat:ball_cactus_plantable_on`. By default, it contains Cactus, Dirt, Grass Block, Podzol and Mycelium. When placed on blocks in this tag, Ball Cactus Flowers will **not** grow into the next stage.
 
-All growth stages of Ball Cactus except Growing Ball Cactus deal 1 damage to living entities on contact. Bone meal and bee pollination can advance growth for all growing stages.
+All growth stages of Ball Cactus except Growing Ball Cactus deal 1 damage to living entities on contact. Bone meal and bee pollination can advance growth for all growing stages. Bees can use Ball Cactus Flowers and Flowering Ball Cacti as flowers.
+
+## Crafting
+Ball Cactus Flowers can be used to craft Suspicious Stews that give Prickling for 5 seconds.
 
 ## Smelting
 Smelting Ball Cactus in a Furnace or cooking it on a Campfire or a Smoker results in Dried Ball Cactus. It can be consumed for 2 hunger and 1 saturation, It can also be used to brew Potions of Prickling.
