@@ -56,6 +56,12 @@ The Suspicious Stews obtained can be of one of these types:
 | habitat:enhanced_fairy_ring_mushroom_stem | habitat:enhanced_fairy_ring_mushroom_stem |
 | habitat:fairy_spore_lantern               | habitat:fairy_spore_lantern               |
 
+### `habitat:fairy_ring_mushroom`
+| Blockstate | Value      |
+|------------|------------|
+| mushrooms  | 1-4        |
+| dusted     | true/false |
+
 # Pooka
 
 ## Behavior
