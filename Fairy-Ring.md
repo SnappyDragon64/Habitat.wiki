@@ -98,3 +98,16 @@ A pacified Pooka will follow the player if they are holding either a Golden Carr
 The pacification, breeding and follow items can be changed by changing the items in the following tags: `habitat:pooka_pacification_food`, `habitat:pooka_breeding_food` and `habitat:pooka_food`.
 
 ## IDs and Data
+| Entity        | Item                    |
+|---------------|-------------------------|
+| habitat:pooka | habitat:pooka_spawn_egg |
+
+| NBT             | Value      |
+|-----------------|------------|
+| RabbitType      | 0-5, 99    |
+| AidId           | Effect ID  |
+| AidDuration     | Integer    |
+| AilmentId       | Effect ID  |
+| AilmentDuration | Integer    |
+| ForgiveTicks    | Integer    |
+| IsPacified      | true/false |
