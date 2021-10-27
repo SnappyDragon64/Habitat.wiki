@@ -18,14 +18,33 @@ They grow on their own over time and can be sheared to pluck mushrooms from it. 
 They are 10-16 block tall with the cap being 6 blocks tall. They can rarely be twice as tall as usual. They are made out of Fairy Ring Mushroom Blocks, Fairylight & Fairy Ring Mushroom Stem.
 
 #### Fairy Ring Mushroom Block
-It emits a Fairy Spore particles and a light level of 15. When Enhanced Mushrooms mod is installed, it can be broken with a shear for the appropriate drops.
+It emits a Fairy Spore particles and a light level of 15. When Enhanced Mushrooms is installed, it can be broken with a shear for the appropriate drops.
 
 #### Fairylight
 It emits a light level of 15.
 
-####
+#### Fairy Ring Mushroom Stem
+When Enhanced Mushrooms is installed, during generation, it is replaced by Enhanced Fairy Ring Mushroom Stem, which functions exactly as a wood type in Enhanced Mushrooms does, with the exception of not having Extra Boats compatibility.
 
 ## Crafting
+A Fairy Ring Mushroom surrounded by 8 iron nuggets in a crafting table results in a Fairy Spore Lantern. It emits Fairy Spore particles and a light level of 12.
+
+A Fairy Ring Mushroom can be crafted together with a bowl, a red mushroom and a brown mushroom to make a Suspicious Stew. A Fairy Ring Mushroom can also be fed to a Brown Mooshroom to get a Suspicious Stew when it is milked.
+
+The Suspicious Stews obtained can be of one of these types:
+
+| Effect       | Duration |
+|--------------|----------|
+| Speed        | 12s      |
+| Slowness     | 8s       |
+| Strength     | 8s       |
+| Jump Boost   | 16s      |
+| Regeneration | 10s      |
+| Resistance   | 8s       |
+| Blindness    | 12s      |
+| Hunger       | 16s      |
+| Weakness     | 8s       |
+| Poison       | 10s      |
 
 ## IDs and Data
 
