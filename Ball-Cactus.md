@@ -19,14 +19,13 @@ Ball Cactus Flowers can be planted on blocks in the tag `habitat:ball_cactus_pla
 
 All growth stages of Ball Cactus except Growing Ball Cactus deal 1 damage to living entities on contact. Bone meal and bee pollination can advance growth for all growing stages. Bees can use Ball Cactus Flowers and Flowering Ball Cacti as flowers.
 
-## Crafting
-Ball Cactus Flowers can be used to craft Suspicious Stews that give Prickling for 5 seconds.
-
 ## Smelting
 Smelting Ball Cactus in a Furnace or cooking it on a Campfire or a Smoker results in Dried Ball Cactus. It can be consumed for 2 hunger and 1 saturation, It can also be used to brew Potions of Prickling.
 
 ### Prickling
 When an entity with Prickling is hurt by a mob, it has a chance (50% at level 1, 75% at level 2 and 100% at level 3 onwards) to deal thorns damage equal to its level to the attacker.
+
+Ball Cactus Flowers can be used to craft Suspicious Stews that give Prickling for 5 seconds.
 
 ## IDs and Data
 | Block                                | Item                              |
