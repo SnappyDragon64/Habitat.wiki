@@ -69,7 +69,7 @@ The Pooka (plural: Pooka) is a new mob found in Fairy Rings. It is based on the 
 | 3          | 0.3            | 8     | 5 (Adult), 3 (Child) |
 
 ## Behavior
-It is hostile and will attack Players, Wolves, Rabbits and Iron Golems. When they attack, they apply a negative potion effect to the entity. Each Pooka has one of these effects set as their "ailment effect".
+It is hostile and will attack Players, Wolves, Rabbits and Iron Golems. When they attack, if they are adults, they apply a negative potion effect to the entity. Each Pooka has one of these effects set as their "ailment effect".
 | Effect       | Duration |
 |--------------|----------|
 | Slowness     | 4s       |
@@ -80,7 +80,7 @@ It is hostile and will attack Players, Wolves, Rabbits and Iron Golems. When the
 
 Rabbits turn into Pooka when attacked by them. A rabbit can also be turned into a Pooka by right-clicking it with a Fairy Ring Mushroom or if it walks into a Fairy Ring Mushroom.
 
-When hurt, they apply a positive effect to themselves. Each Pooka has one of these effects set as their "aid effect".
+When hurt, if they are adults, they apply a positive effect to themselves. Each Pooka has one of these effects set as their "aid effect".
 | Effect       | Duration |
 |--------------|----------|
 | Speed        | 6s       |
@@ -89,11 +89,11 @@ When hurt, they apply a positive effect to themselves. Each Pooka has one of the
 | Regeneration | 5s       |
 | Resistance   | 4s       |
 
-Pooka can be pacified by feeding them Golden Carrots as long as they are not near any hostile Pooka. This grants the advancement ***Fae Whisperer***. Each attempt has a 20% chance of pacification for an adult and 80% for a child. Pacified Pooka have vertical eyes akin to regular Rabbits. Pacified Pooka will not attack players and will avoid Wolves and Iron Golems. If any player hurts them directly or indirectly, they will become hostile again. Hurting any Pooka (hostile or pacified) in the vicinity of Pacified Pooka will also cause them to become hostile again. After they have been turned hostile, they have a 10 minute timer before they can be pacified again. Feeding Golden Carrots while the timer is active reduces the time left by 10%. This timer is also activated when a Rabbit is turned into a Pooka.
+Pooka can be pacified by feeding them Golden Carrots as long as they are not near any hostile Pooka. This grants the advancement ***Fae Whisperer***. Each attempt has a 20% chance of pacification for an adult and 80% for a child. Pacified Pooka have vertical eyes akin to regular Rabbits. Pacified Pooka will not attack players and will avoid Wolves and Iron Golems. If any player hurts them directly or indirectly, they will become hostile again. Hurting any Pooka (hostile or pacified) in the vicinity of Pacified Pooka will also cause them to become hostile again. After they have been turned hostile, they have a 10 minute timer before they can be pacified again. Feeding Golden Carrots while the timer is active reduces the time left by 10%. This timer is also activated when a Rabbit is turned into a Pooka. Feeding a pacified Pooka a Golden Carrot will heal it.
 
 Pooka can be bred using Fairy Ring Mushrooms regardless of whether they have been pacified. The child will only be pacified if both of their parents are.  Pacified Pooka can be sheared to turn them back into Rabbits.
 
-A pacified Pooka will follow the player if they are holding either a Golden Carrot or a Fairy Ring Mushroom. While following the player, they have a 3.33% chance per tick to apply their "aid effect" to the player. Feeding a Pooka a Golden Carrot will heal them.
+A pacified Pooka will follow the player if they are holding either a Golden Carrot or a Fairy Ring Mushroom. While following the player, if it is an adult, it has a 3.33% chance per tick to apply its "aid effect" to the player.
 
 The pacification, breeding and follow items can be changed by changing the items in the following tags: `habitat:pooka_pacification_food`, `habitat:pooka_breeding_food` and `habitat:pooka_food`.
 
