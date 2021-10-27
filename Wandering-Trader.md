@@ -2,7 +2,7 @@ The Wandering Trader can trade the following things to make them obtainable in o
 
 ## Common Trades
 |            Item            | Cost | Max Trades |
-| :---                       | ---: |       ---: |
+| -------------------------- | ---- | ---------- |
 | Rafflesia                  |    3 |         12 |
 | Kabloom Fruit              |    3 |         12 |
 | Slime Fern                 |    1 |         12 |
