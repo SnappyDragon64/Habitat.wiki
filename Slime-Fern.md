@@ -6,7 +6,7 @@ It is found below y=40 in Slime Chunks in the Overworld. It generates in patches
 ## Behavior
 Slime Ferns act as a visual indicator for Slime Chunks. They drip slime particles. It can be placed on all six sides on a block.
 
-When Bone Meal is used on it, it can create more Slime ferns on valid blocks in an area around it.
+When Bone Meal is used on it *in a Slime Chunk*, it can create more Slime ferns on valid blocks in an area around it.
 
 It can also be placed in a flower pot.
 
