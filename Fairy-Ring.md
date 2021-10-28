@@ -14,6 +14,8 @@ They can be found in 4 stages, having mushrooms ranging from 1 to 4. They emit F
 
 They grow on their own over time and can be sheared to pluck mushrooms from it. Fairy Ring Mushrooms can be used to increase the number of mushrooms in a block. They can be dusted with Redstone Dust to prevent them from growing. Bone meal can be used to advance their growth and to grow Huge Fairy Ring Mushrooms. A fully grown Fairy Ring Mushroom on blocks in the block tag `minecraft:mushroom_grow_block` has a higher chance to become a Huge Fairy Ring Mushroom when Bone Meal is used.
 
+If Farmer's Delight is installed, they work as Compost activators.
+
 ### Huge Fairy Ring Mushroom
 They are 10-16 block tall with the cap being 6 blocks tall. They can rarely be twice as tall as usual. They are made out of Fairy Ring Mushroom Blocks, Fairylight & Fairy Ring Mushroom Stem.
 
