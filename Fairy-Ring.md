@@ -66,9 +66,9 @@ The Suspicious Stews obtained can be of one of these types:
 
 # Pooka
 The Pooka (plural: Pooka) is a new mob found in Fairy Rings. It is based on the Killer Bunny.
-| Max Health | Movement Speed | Armor | Damage               |
-|------------|----------------|-------|----------------------|
-| 3          | 0.3            | 8     | 5 (Adult), 3 (Child) |
+| Max Health | Movement Speed | Armor | Damage |
+|------------|----------------|-------|--------|
+| 3          | 0.3            | 8     | 5      |
 
 ## Behavior
 It is hostile and will attack Players, Wolves, Rabbits and Iron Golems. When they attack, if they are adults, they apply a negative potion effect to the entity. Each Pooka has one of these effects set as their "ailment effect".
