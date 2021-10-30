@@ -20,7 +20,8 @@ A Suspicious Stew can be used on it to change the effect of the cloud created an
 
 <img src="https://i.imgur.com/bYHRxko.png" width="200">
 
-<img src="https://i.imgur.com/ZftqctW.png" height="150">
+
+<img src="https://i.imgur.com/ZftqctW.png" height="100">
 
 It can be planted in a flower pot.
 
