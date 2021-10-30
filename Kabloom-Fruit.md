@@ -1,7 +1,8 @@
 Kabloom Fruit was added in the update 0.2 and received more content in updates 0.2.2 and 0.3. It is loosely based on exploding cucumbers.
 
-<img src="https://i.imgur.com/EMgbUtK.png" height="100" align="right">
-<img src="https://i.imgur.com/qEGq6p5.gif" width="300" align="right">
+<img src="https://i.imgur.com/EMgbUtK.png" width="500" align="right">
+
+<img src="https://i.imgur.com/qEGq6p5.gif" height="300" align="right">
 
 ## Generation
 It is found in Plains biomes in the form of a bush. It generates in patches and has a default chance per chunk of 1 in 144.
