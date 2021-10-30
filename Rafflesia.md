@@ -18,9 +18,9 @@ When any entity collides with it, it creates an area of effect cloud lasting 1 s
 
 A Suspicious Stew can be used on it to change the effect of the cloud created and grants the advancement ***Suspicious...***. Only one Suspicious Stew can be used at a time. A Comparator outputs a value of 1 with a Rafflesia containing a Suspicious Stew.
 
-<img src="https://i.imgur.com/bYHRxko.png" width="200">
-
 <img src="https://i.imgur.com/ZftqctW.png" height="200" align="right">
+
+<img src="https://i.imgur.com/bYHRxko.png" width="200">
 
 It can be planted in a flower pot.
 
