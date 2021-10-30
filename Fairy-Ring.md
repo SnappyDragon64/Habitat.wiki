@@ -69,8 +69,8 @@ The Suspicious Stews obtained can be of one of these types:
 | dusted     | true/false |
 
 # Pooka
-<img src="https://i.imgur.com/6UHGW3c.png" height="200" align="right">
 <img src="https://i.imgur.com/XZSsHg6.png" height="200" align="right">
+<img src="https://i.imgur.com/6UHGW3c.png" height="200" align="right">
 The Pooka (plural: Pooka) is a new mob found in Fairy Rings. It is based on the Killer Bunny.
 
 | Max Health | Movement Speed | Armor | Damage |
