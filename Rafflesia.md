@@ -1,10 +1,9 @@
 Rafflesia was added in the update 0.1.
 
 ## Generation
-<img src="https://i.imgur.com/znVBj4R.png" width="200">
 It is found in Jungle biomes, excluding Bamboo Jungles. It generates in patches of 1-2 and has a default chance per chunk of 1 in 3. Generation attempts may be obstructed by bushes and trees.
-<br clear="left"/>
 
+<img src="https://i.imgur.com/znVBj4R.png" width="200">
 
 ## Behavior
 It drops itself as an item when broken.
