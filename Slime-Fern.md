@@ -1,5 +1,7 @@
 Slime Fern was added in the update 0.2.1.
 
+<img src="https://i.imgur.com/xkVtrmv.gif" height="300" align="right">
+
 ## Generation
 It is found below y=40 in Slime Chunks in the Overworld. It generates in patches occupying a region of up to 4 x 5 x 4 blocks and has a default chance per chunk of 1 in 2. This lowers their occurrence when combined with the Slime Chunk check.
 
