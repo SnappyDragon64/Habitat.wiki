@@ -1,11 +1,9 @@
 Kabloom Fruit was added in the update 0.2 and received more content in updates 0.2.2 and 0.3. It is loosely based on exploding cucumbers.
 
-<img src="https://i.imgur.com/qEGq6p5.gif" height="200" align="right">
+<img src="https://i.imgur.com/qEGq6p5.gif" height="300" align="right">
 
 ## Generation
 It is found in Plains biomes in the form of a bush. It generates in patches and has a default chance per chunk of 1 in 144.
-
-<img src="https://i.imgur.com/EMgbUtK.png" width="500" align="right">
 
 ## Behavior
 Kabloom Fruit grows in bushes with 8 total growth stages. The last 4 stages are repeated when the fruit is dropped or removed. Bone meal can be used on it to advance multiple stages at a time. It can also be pollinated by bees.
