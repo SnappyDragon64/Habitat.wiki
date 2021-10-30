@@ -30,6 +30,8 @@ It emits a light level of 15.
 #### Fairy Ring Mushroom Stem
 When Enhanced Mushrooms is installed, during generation, it is replaced by Enhanced Fairy Ring Mushroom Stem, which functions exactly as a wood type in Enhanced Mushrooms does, with the exception of not having Extra Boats compatibility.
 
+<img src="https://i.imgur.com/BBwOXcz.png" height="250" align="right">
+
 ## Crafting
 A Fairy Ring Mushroom surrounded by 8 iron nuggets in a crafting table results in a Fairy Spore Lantern. It emits Fairy Spore particles and a light level of 12.
 
