@@ -73,6 +73,8 @@ The Pooka (plural: Pooka) is a new mob found in Fairy Rings. It is based on the 
 | Max Health | Movement Speed | Armor | Damage |
 |------------|----------------|-------|--------|
 | 3          | 0.3            | 8     | 5      |
+<img src="https://i.imgur.com/6UHGW3c.png" height="200" align="right">
+<img src="https://i.imgur.com/XZSsHg6.png" height="200" align="right">
 
 ## Behavior
 It is hostile and will attack Players, Wolves, Rabbits and Iron Golems. When they attack, if they are adults, they apply a negative potion effect to the entity. Each Pooka has one of these effects set as their "ailment effect".
