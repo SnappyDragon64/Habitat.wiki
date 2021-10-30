@@ -1,5 +1,7 @@
 Ball Cactus was added in the update 0.3.
 
+<img src="https://i.imgur.com/8ILUC58.png" height="200" align="right">
+
 ## Generation
 It is found in Deserts and Badlands. It generates in patches and has a default chance per chunk of 1 in 14. A patch can be of one of the 4 color variants: Orange, Pink, Red and Yellow.
 
